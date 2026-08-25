@@ -36,7 +36,7 @@ export const storeUrls = {
 } as const;
 
 // 통신판매업 신고번호 (미신고 시 빈 문자열 — 푸터에서 값이 있을 때만 노출)
-export const salesRegNo = '';
+export const salesRegNo = '제2026-경기하남-1525호';
 
 // 페르소나 점수 데모 (홈 "같은 제품, 페르소나에 따라 다른 점수" 섹션)
 // 점수는 실제 프로덕션 DB(persona_scores.final_score, 반올림)에서 가져온 값입니다.
