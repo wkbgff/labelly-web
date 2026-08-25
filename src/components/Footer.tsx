@@ -64,7 +64,8 @@ export function Footer() {
         </div>
         <div style={{ borderTop: '1px solid #E8EAED', marginTop: 40, paddingTop: 24 }}>
           <div style={{ fontSize: 13, color: '#8A9097', lineHeight: 1.8 }}>
-            쓰리스타즈 | 대표 김성태 | 사업자등록번호 227-21-62488 | 주소 경기도 하남시 미사강변한강로 135, 스카이폴리스 가1029호 | 문의{' '}
+            쓰리스타즈 | 대표 김성태 | 사업자등록번호 227-21-62488 | 주소 경기도 하남시 미사강변한강로 135, 미사강변
+            스카이폴리스 10층 가1029호(망월동) | 문의{' '}
             <a href="mailto:labellysupport@gmail.com" style={{ color: '#646B73', textDecoration: 'underline' }}>
               labellysupport@gmail.com
             </a>
